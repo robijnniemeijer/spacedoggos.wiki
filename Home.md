@@ -19,6 +19,10 @@ Zo ben ik op dit scherm gekomen: zie printscreen
 # 3: kun je een aparte plek maken voor al je vragen
 # 4: hoe werkt die resultregel uit chapter 4: in het voorbeeld staat een vergelijking die nergens op slaat als je eerst zegt uint result = 0
 # 5: is in chapter 7 dit wel logisch? als a al een waarde heeft zou je hem niet als uint a maar als a opnemen, idem voor b of is het idee hier nu juist dat je nog geen waarde weet, maar wel wat je met de waardes wilt doen (dit lijkt mij het antwoord?!)
+#6: in chapter 8 heb ik moeite de vraag te lezen: is hij in begrijpelijk nederlands over te zetten en kan ik hem dan wel maken?
+#7 chapter 8 - waarom een accolade om in de functie iets toe te voegen?
+
+
 
 **Chapter 1**
 
@@ -292,3 +296,37 @@ contract SpaceDoggos {
 
     }
 }
+
+Chapter 8
+Structs creeren: Na het raamwerk te hebben gedefinieerd kun je waarden toewijzen: vaste en variabele.
+Handig voorbeeld:
+Creating structs
+Structs are created by specifying the values for each struct property.
+
+struct Car {
+    string make;
+    string model;
+    uint16 year;
+}
+
+function makeCar(uint16 _year) {
+    Car myCar = Car({
+        make: "Nissan",
+        model: "Micra",
+        year: _year
+    });
+}
+
+moeilijk is hier de eerste zin - wat is de bedoeling ervan?
+let op: struct begint en eindigt met accolade!
+function zet om de nu met waarden ingevulde struct nog weer haakjes en eindigt met ;
+
+DIT EVEN NAVRAGEN ? NAZOEKEN
+function begint met naam van de functie (kan met een variabele erin zoals _year hierboven) 
+gevolgd door een inleiding die beschrijft dat de function voor Car myCar in het struct Car de volgende waarden geeft aan de variabelen, nl. make: "Nissan", model: "Micra", year: _year 
+
+Storage Types
+Solidity heeft twee opslagopties: storage (op de blockchain) of memory goedkoper, maar niet voor eeuwig - een tijdelijke plek die verdwijnt als de info  niet meer nodig is. By default, refereren structs en arrays naar storage, alle andere variabelen gebruiken memory. Als je zeker wilt zijn dat een bepaalde variabele als memory worden opgeslagen (bijv. vanwege kosten dus) gebruik je het memory keyword:
+
+Pizza memory favoritePizza = Pizza({type: "pepperoni"});
+
