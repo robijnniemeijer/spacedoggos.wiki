@@ -21,7 +21,8 @@ Zo ben ik op dit scherm gekomen: zie printscreen
 # 5: is in chapter 7 dit wel logisch? als a al een waarde heeft zou je hem niet als uint a maar als a opnemen, idem voor b of is het idee hier nu juist dat je nog geen waarde weet, maar wel wat je met de waardes wilt doen (dit lijkt mij het antwoord?!)
 #6: in chapter 8 heb ik moeite de vraag te lezen: is hij in begrijpelijk nederlands over te zetten en kan ik hem dan wel maken?
 #7 chapter 8 - waarom een accolade om in de functie iets toe te voegen?
-
+#8 chapter 8 - het lijkt alsof de antwoorden een andere syntax (opbouw) hebben dan de les
+#9 chapter 9 - waarom mag je mapping zonder het woord mapping en de manier met het pijltje toepassen, dus niet zoals eerder mapping(address => Doggo) doggos;
 
 
 **Chapter 1**
@@ -184,7 +185,7 @@ Nu we weten welke eigenschappen (struct) een doggo kan hebben gaan we de voorber
 hierbij valt op: 
 dat er geen spatie na mapping komt!
 dat er een key-type, key-value en mappingname zijn
-key-type kan geen struc of mapping zijn, wel string, address, bolean, uint of int
+key-type kan geen struct of mapping zijn, wel string, address, bolean, uint of int
 
 mapping(adress => Doggo) doggos; betekent dat deze mapping de naam krijgt doggos en hij op een bepaald ethereum adres het het eerder bewaarde struct Doggo (met de eigenschappen van cf struct met de naam Doggo) vastlegt.
 
@@ -297,7 +298,7 @@ contract SpaceDoggos {
     }
 }
 
-Chapter 8
+# Chapter 8
 Structs creeren: Na het raamwerk te hebben gedefinieerd kun je waarden toewijzen: vaste en variabele.
 Handig voorbeeld:
 Creating structs
